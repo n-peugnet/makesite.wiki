@@ -1,5 +1,14 @@
-[Principles](Principles)
+## [Principles](Principles)
 
-[Usage](Usage)
+- [Basics](Principles#basics)
+- [Configuration](Principles#configuration)
+- [Tags](Principles#tags)
 
-[Development](Development)
+## [Usage](Usage)
+
+- [Dependencies](Usage#dependencies)
+- [Tutorial](Usage#tutorial)
+- [Customization](Usage#customization)
+- [Limitations](Usage#limitations)
+
+## [Development](Development)
