@@ -46,3 +46,15 @@ according `config` file.
 
 Styles can also be easily defined for one or a set of pages by adding `.css`
 files in the `assets` folders.
+
+
+## Limitations
+
+A static-site-generator based on a Makefile is not really the sanest idea.
+This is why Makesite has some serious limitations. Here is the full list:
+- The ` ` character is not allowed in any file or folder name (and the use
+  of any special character is strongly discouraged). Instead you can use the
+  character `_` which will be converted to space in the default title.
+- The `$` character must be written `$$` in `config` files not to be
+  interpreted as a variable in Makesite.
+- The name `assets` is reserved and cannot be used as a page name.
